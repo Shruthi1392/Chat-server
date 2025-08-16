@@ -1,0 +1,18 @@
+2025-08-16 10:52:49,292 INFO Server listening on 0.0.0.0:5000 (max 200)
+2025-08-16 10:53:27,926 INFO ('127.0.0.1', 50284) connected as Alice
+2025-08-16 10:53:49,593 INFO Alice disconnected
+2025-08-16 10:54:07,113 INFO ('127.0.0.1', 50293) connected as Alice
+2025-08-16 10:58:05,018 INFO Alice disconnected
+2025-08-16 10:58:08,809 INFO ('127.0.0.1', 50320) connected as Alice
+2025-08-16 10:58:41,926 INFO Alice disconnected
+2025-08-16 10:58:49,848 INFO ('127.0.0.1', 50329) connected as Alice
+2025-08-16 10:59:01,572 INFO Alice@('127.0.0.1', 50329): python client.py --host 127.0.0.1 --port 5000 --name Bob
+2025-08-16 11:00:15,205 INFO Alice disconnected
+2025-08-16 11:00:20,691 INFO ('127.0.0.1', 50333) connected as Alice
+2025-08-16 11:00:36,462 INFO ('127.0.0.1', 50338) connected as Bob
+2025-08-16 11:00:43,427 INFO Bob@('127.0.0.1', 50338): Hi
+2025-08-16 11:00:57,332 INFO Alice@('127.0.0.1', 50333): Heyy, how have you been?
+2025-08-16 11:01:17,585 INFO Bob@('127.0.0.1', 50338): Doing great! What about you?
+2025-08-16 11:01:56,834 INFO Bob disconnected
+2025-08-16 11:01:59,385 INFO Alice@('127.0.0.1', 50333): python client.py --host 127.0.0.1 --port 5000 --name Bob
+2025-08-16 11:03:46,226 INFO Alice disconnected
